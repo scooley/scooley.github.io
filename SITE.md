@@ -100,7 +100,10 @@ The homepage and gallery use the demo's browser-default (`medium`) font scale
 with component-relative `em` sizes. This prevents Minimal Mistakes' responsive
 root font enlargement from inflating those components. Heading and caption
 fonts inherit the shared site font; paragraph and section spacing follow the
-demo. Article and resume type sizing remains controlled by the theme.
+demo. Main-body paragraphs, lists, and quotes on articles, pages, and archives
+use a slightly smaller scale (`0.9rem`) from the theme's medium breakpoint up,
+with a `1.65` line height. Mobile body text retains the theme's default size;
+headings, navigation, and the homepage/gallery scale are unchanged.
 
 `_includes/head/custom.html` links to the generated `assets/css/dark.css`
 (built from `assets/css/dark.scss`). The script adjusts that link's media

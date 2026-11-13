@@ -16,6 +16,21 @@ body {
   font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
+.page__content,
+.archive {
+  > p,
+  > ul,
+  > ol,
+  > dl,
+  > blockquote {
+    line-height: 1.65;
+
+    @include breakpoint($medium) {
+      font-size: 0.9rem;
+    }
+  }
+}
+
 figcaption {
   font-family: inherit;
 }
