@@ -110,6 +110,7 @@ I worked on a small prototype team in SQL building tools to derive insights on u
 
 | Recording | Year | Topic | Audience / context |
 | --- | --- | --- | --- |
+| [AI Frontiers — Episode 16](https://swamp-club.com/podcast/2026-11-16) | 2026 | AI news for engineers and using agents for product management | Podcast with Adam Jacob, Paul Stack, and Nick Stinemates; November 16 |
 | [AKS hybrid at Microsoft Ignite](https://www.youtube.com/watch?v=tpzqWuX6-G8) | 2022 | Hybrid AKS, Azure Arc, and Kubernetes at the edge | Interview with Matt McSpirit at Microsoft Ignite |
 | [Windows Subsystem for Linux — MS Dev Show #192](https://www.youtube.com/watch?v=WwP9g0ckhEE) | 2018 | Windows Subsystem for Linux | Podcast with Tara Raj |
 | [Set up a Windows dev environment that feels like $HOME](https://learn.microsoft.com/en-us/shows/build-2018/brk3505) | 2018 | WSL, VS Code, and Hyper-V for Linux development on Windows | Microsoft Build; co-presented with Tara Raj.  ~300 person audience |
