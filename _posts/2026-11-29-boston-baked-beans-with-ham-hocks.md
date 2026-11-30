@@ -2,7 +2,7 @@
 title: "Boston baked beans with ham hocks"
 date: 2026-11-29
 categories: [food]
-tags: [recipes, beans]
+tags: [recipes, beans, leftovers]
 excerpt: "My take on Sap Bush Hollow Farm Store's baked beans: white beans soaked with maple yogurt, plus a little extra spice."
 ---
 
