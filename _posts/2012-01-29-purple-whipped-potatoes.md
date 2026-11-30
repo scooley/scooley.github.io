@@ -6,7 +6,7 @@ tags: [recipes, potatoes, thanksgiving]
 excerpt: "Purple whipped potatoes with roasted garlic, caramelized onion, and blue cheese, shared by my sister Sylvia for Thanksgiving in 2011."
 ---
 
-My sister Sylvia shared this recipe with me for Thanksgiving in 2011. It is a fun addition to thankgiving because of the purple while being a delightful take on the standard mashed potato.
+My sister Sylvia shared this recipe with me for Thanksgiving in 2011. It is a fun addition to thankgiving (purple?!) while being a delightful take on the standard mashed potato.
 
 A few yellow potatoes give it some bulk and make the texture smoother. Butter, cream, roasted garlic, caramelized onion, and a handful of blue cheese do the rest.
 
