@@ -1,9 +1,9 @@
 ---
 title: "Purple whipped potatoes"
-date: 2026-11-29
+date: 2012-01-29
 categories: [food]
 tags: [recipes, potatoes, thanksgiving]
-excerpt: "Purple whipped potatoes with roasted garlic, caramelized onion, and blue cheese, shared by my sister Sylvia for Thanksgiving in 2012."
+excerpt: "Purple whipped potatoes with roasted garlic, caramelized onion, and blue cheese, shared by my sister Sylvia for Thanksgiving in 2011."
 ---
 
 My sister Sylvia shared this recipe with me for Thanksgiving in 2011. It is a fun addition to thankgiving because of the purple while being a delightful take on the standard mashed potato.
