@@ -3,9 +3,9 @@ main:
     url: /blog/
   - title: "Knitting"
     url: /knitting/
+  - title: "Recipes"
+    url: /recipes/
   - title: "Experiments"
     url: /projects/
   - title: "My resume"
     url: /resume/
-  - title: "Say hello"
-    url: /#contact
